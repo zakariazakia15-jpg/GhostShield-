@@ -1,0 +1,12 @@
+*.o
+*.ko
+*.mod.c
+*.order
+*.symvers
+*.onnx.hex
+__pycache__
+*.pyc
+node_modules/
+.env
+cicids_sample.csv
+*.log
